@@ -1,9 +1,0 @@
-SESSION 991 process=4100 thread=8728 clock=GetTickCount64; SDK void APIs have no device ACK
-CAPTURE stdoutHandle=1 stderrHandle=1 stderrCRT=1 rawVendorEncoding=preserved
-TRACE 5534828 S1_CONTEXT user=MinhDuc sid=S-1-5-21-1994798216-1382736283-77339429-1001 elevated=false integrityRid=8192 session=1 cwd=E:\Led_RGB_ControlCenter_For_PC\LED_Ram__GPU\Hoshizora\WorkingSpace\beta_version_13_dev\Hoshizora_Phase2A tokenSource=process-effective
-TRACE 5534828 before-sdk service=CTIIO state=1 statusWin32=0 startType=3 configWin32=0
-TRACE 5534828 capture-test-no-hardware 
-WIN32_HANDLE_CAPTURE
-SEPARATE_MSVC_CRT_CAPTURE
-STDERR_CAPTURE
-TRACE 5534828 worker-scope-ended 

@@ -31,3 +31,9 @@ cmake_install.cmake
 *.user
 *.db
 *.opendb
+
+# Hoshizora Phase 2A generated build and test artifacts
+/Hoshizora_Phase2A/.generated/
+
+# Per-machine runtime state, logs, and telemetry
+/Hoshizora_Phase2A/dist-portable/user-data/

@@ -1,5 +1,0 @@
-helper-start
-parent-exited
-journal-snapshot-written
-journal-ready
-removal-blocked

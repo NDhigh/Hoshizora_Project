@@ -1,2 +1,0 @@
-0
-2357 281474977306215 1760129600000000000 a0d9bd55ccdeb18477c58cc1d0867371 1 libc\mingw\lib-common\api-ms-win-crt-multibyte-l1-1-0.def

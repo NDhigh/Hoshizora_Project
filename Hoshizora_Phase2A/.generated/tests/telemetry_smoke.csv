@@ -1,5 +1,0 @@
-t_ms,mode,studio_effect,matrix_mode,audio_rms,audio_peak,strimer_env,drive_level,drive_pulse,dirty_ports,hid_send_ms,frame_gap_ms,queued_signals,active_drops,busy_skips
-1000,1,14,37,0.010,0.040,0.050,0.050,0.000,0,0,22,0,0,0
-1022,1,14,37,0.060,0.350,0.800,0.800,0.720,2,5,22,0,1,0
-1044,1,14,37,0.050,0.280,0.740,0.740,0.120,4,7,22,1,1,0
-1160,1,14,37,0.020,0.090,0.450,0.450,0.000,4,6,22,0,2,0
