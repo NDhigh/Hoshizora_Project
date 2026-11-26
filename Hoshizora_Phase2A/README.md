@@ -1,6 +1,6 @@
-# STOP — DO NOT RUN THE THREE COPIED BETA 11 EXECUTABLES
+# STOP — DO NOT RUN THE STALE INSTALLER BINARIES
 
-`dist/HoshizoraSetup-x64.exe`, `dist/Uninstall.exe`, and `dist/Hoshizora-AudioFix-Candidate.exe` are stale Beta 11 files. They are not Beta 12 deliverables. Do not launch them, install from them, or use them to remove an installation. They remain in `dist` because deletion was blocked by policy. Beta 12 build inputs do not include these files.
+`dist/HoshizoraSetup-x64.exe` and `dist/Uninstall.exe` were stale Beta 10 binaries and have been moved to `..\..\TrashWorkingSpace\beta13_cleanup_2026-11-27\dist\` for preservation. They are not Beta 12 or Beta 13 deliverables; do not run them. The previously mentioned `dist/Hoshizora-AudioFix-Candidate.exe` was not present during the audit. Beta 12 build inputs do not include these files.
 
 # HOSHIZORA 0.3.0-beta.12 — RAM/Luma parity diagnostic branch
 
@@ -23,7 +23,7 @@ Beta 12 adds project-owned trace and bridge instrumentation plus opt-in diagnost
 
 Toolchain: repository-local Zig 0.15.2. From this directory, run `tools/build.ps1 -Configuration Release` in PowerShell, then `tools/Finalize-Beta12-RamParity.ps1 -Configuration Release`. The build creates Beta 12 GUI/service/session binaries and runs offline/mock fixtures; it does not start the SDK or issue hardware writes. Finalization records source, fixture, binary and archived-trace hashes. Build logs and fixture hashes are stored under `report/logs/final-build-Release`. The proprietary iGame SDK is not bundled in Beta 12 `dist`; a future owner-approved trial must explicitly point to a licensed external vendor directory.
 
-This branch has no Beta 12 installer. `dist` still contains copied installer, uninstaller, and AudioFix executables from Beta 11; they are stale and must not be run or represented as Beta 12 deliverables. The inherited installer tooling is pinned to Beta 10 and is not a Beta 12 package path. Existing service/pipe identity in the inherited source is not a qualified isolated installation configuration. Do not install or run this branch as a background service.
+This branch has no Beta 12 installer. The inherited Beta 10 installer tooling and its installer tests were moved to `..\..\TrashWorkingSpace\beta13_cleanup_2026-11-27\` for preservation; they are not a Beta 12 package path. Existing service/pipe identity in the inherited source is not a qualified isolated installation configuration. Do not install or run this branch as a background service.
 
 ## Result labels
 
