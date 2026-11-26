@@ -1,0 +1,395 @@
+﻿PASS Sixteen effect choices are exposed
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Effect card center resolves to its own action
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Hit area remains in the logical canvas
+PASS Each effect has one selectable hit area
+PASS Reserved vendor effect cannot be selected
+PASS Switching device profiles retains GPU color
+PASS Switching device profiles retains RAM color
+PASS PCB remains unchecked by default
+PASS At least one output stays selected
+PASS PCB can be independently included
+PASS The sole PCB output cannot be deselected
+PASS PCB profile retains its independent color
+PASS Keyboard speed respects upper hardware bound
+PASS Keyboard speed respects lower hardware bound
+PASS Out-of-range RGB input cannot corrupt a profile
+PASS Hexadecimal input updates RGB channels
+PASS An old Apply reply preserves newer unsent edits
+PASS An acknowledged unchanged Apply clears pending state
+PASS Space drag clamps lower coordinates
+PASS Space drag clamps upper coordinates
+PASS PCB spatial placement clamps lower bounds
+PASS PCB spatial placement clamps upper bounds
+PASS Undetected PCB zones are not invented
+PASS Undetected PCB zone selection preserves the existing mask
+PASS PCB menu deduplicates reported zones and excludes RAM
+PASS PCB selector uses native zone index rather than row ordinal
+PASS Non-PCB zone selection is rejected
+PASS Sparse PCB zone indices map correctly
+PASS All detected PCB zones can be restored
+PASS PCB card names the selected native zone rather than the first header
+PASS PCB card counts the selected detected zones
+PASS Missing PCB selection does not fall back to an unrelated header
+PASS RAM card summarizes actual module count and equal LED counts
+PASS RAM card distinguishes modules with unequal LED counts
+PASS RAM card does not invent missing LED counts
+PASS GPU card retains the detected GPU name
+PASS Speed endpoints match the full track
+PASS Speed drag uses range 1 to 5
+PASS Global tab shows its inactive shared profile when Link is off
+PASS Inactive Global rejects effect, color, input and slider edits without enabling Link
+PASS Inactive Global has no editable shared control targets
+PASS GPU tab remains editable when independent
+PASS Music speed is disabled
+PASS Music sensitivity is enabled
+PASS Static sensitivity is disabled
+PASS Brightness reaches zero exactly
+PASS Brightness reaches 100 exactly
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS Only music exposes audio sensitivity
+PASS PCB tab preserves linked devices
+PASS Linked device settings display the shared profile without editing it accidentally
+PASS PCB power can be disabled without changing GPU/RAM link
+PASS PCB power can be re-enabled
+PASS PCB can leave Link while GPU and RAM remain linked
+PASS Rainbow color mode retains the independent Music effect
+PASS White preset selects only white without replacing Music effect
+PASS PCB rejoins Link without altering its saved local profile
+PASS Global edits shared controls while preserving Link
+PASS Single color is available for every Music pattern
+PASS Rainbow mode is available for every Music pattern
+PASS Single color is available for every Music pattern
+PASS Rainbow mode is available for every Music pattern
+PASS Single color is available for every Music pattern
+PASS Rainbow mode is available for every Music pattern
+PASS Single color is available for every Music pattern
+PASS Rainbow mode is available for every Music pattern
+PASS Typing a channel changes Music to selected color
+PASS Linked device card cannot silently change the shared effect
+PASS Mouse selection hides keyboard focus decoration
+PASS Tab restores visible keyboard focus
+PASS DPI viewport fills or scrolls without shrinking text
+PASS Responsive hit areas remain inside the enlarged client
+PASS Scaled pointer coordinates select the intended controls
+PASS Expanded slider still reaches its exact endpoint
+PASS DPI viewport fills or scrolls without shrinking text
+PASS Responsive hit areas remain inside the enlarged client
+PASS Scaled pointer coordinates select the intended controls
+PASS Expanded slider still reaches its exact endpoint
+PASS DPI viewport fills or scrolls without shrinking text
+PASS Responsive hit areas remain inside the enlarged client
+PASS Scaled pointer coordinates select the intended controls
+PASS Expanded slider still reaches its exact endpoint
+PASS DPI viewport fills or scrolls without shrinking text
+PASS Responsive hit areas remain inside the enlarged client
+PASS Scaled pointer coordinates select the intended controls
+PASS Expanded slider still reaches its exact endpoint
+PASS DPI viewport fills or scrolls without shrinking text
+PASS Responsive hit areas remain inside the enlarged client
+PASS Scaled pointer coordinates select the intended controls
+PASS Expanded slider still reaches its exact endpoint
+PASS All fifteen verified native hub presets are named
+PASS Link Mooncenter opens its dedicated page
+PASS Opening Mooncenter does not change RGB lighting
+PASS RGB child edits are hidden on the Mooncenter page
+PASS Unvalidated hub streaming cannot be selected
+PASS Hub sync cannot start while Link devices is off
+PASS Hub sync cannot start from unsupported Space mode
+PASS Hub sync waits for pending RGB settings to be applied
+PASS Validated streaming selects all hub ports without sending hardware commands
+PASS Native hub mode exposes preset editing
+PASS Hub port editor selects an independent preset
+PASS Hub brightness edits only the selected port
+PASS Hub speed clamps to the documented minimum
+PASS Hub speed clamps to the documented maximum
+PASS Hub port mask cannot become empty
+PASS All ten hub ports can be selected
+PASS Merged hub presets cannot silently omit a port
+PASS RGB Apply reply preserves pending hub edits
+PASS Import changes only the hub draft and preserves unsent RGB edits
+PASS An old hub Apply reply preserves newer hub edits
+PASS Connecting cannot erase an unsubmitted hub draft
+PASS Connecting or importing alone never enables a boot-memory write
+PASS Successful native Apply enables the explicit memory-save action
+PASS Unapplied preset changes disable memory save
+PASS A lost hub can be detached without reconnecting to hardware
+PASS Sparse hub ports use reported LED counts instead of the port total
+PASS Mooncenter controls stay within the responsive viewport
+PASS Mooncenter hit targets do not overlap
+PASS Mooncenter controls stay within the responsive viewport
+PASS Mooncenter hit targets do not overlap
+PASS Mooncenter controls stay within the responsive viewport
+PASS Mooncenter hit targets do not overlap
+PASS Mooncenter controls stay within the responsive viewport
+PASS Mooncenter hit targets do not overlap
+PASS Merge Tiling sends wire ID2 and uses effect6 controls
+PASS Native static exposes brightness and exactly one color
+PASS Sync effect selection restores its own saved parameters
+PASS Merge presets retain distinct per-effect speed
+PASS Async copy copies the selected fan to matching device types
+PASS Async remembers per-port region settings for each effect
+PASS Fan draft cannot mark lighting modified
+PASS Refresh preserves unsubmitted fan settings
+PASS Fixed draft must be applied before a flash save
+PASS Unused Fixed draft does not block Memory mode saves
+PASS Merge always selects the native hub renderer
+PASS Merge has no PC renderer toggle
+PASS Retired PC toggle action cannot change the hub mode
+PASS Applied native Merge supports explicit boot save
+PASS Native Merge does not require a linked PC producer
+PASS Sync Effect remains native
+PASS Async Effect remains native
+PASS Leaving motherboard sync returns to native
+PASS Empty physical ports retain configuration without software assignments
+PASS Selecting an empty port explains its physical LED count
+PASS HOSHIZORA Sync retains independent GPU RAM and PCB identification
+PASS Mooncenter Forward uses native wire direction 1
+PASS Forward chain shows logical Order rather than physical connectors
+PASS Physical connector row follows the custom chain without virtual device labels
+PASS Mooncenter Reverse uses native wire direction 0
+PASS Reverse is reflected in the displayed chase direction
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Every Moon tab fits the viewport
+PASS Every Moon tab has disjoint hit targets
+PASS Back returns to the existing RGB page
+PASS Navigation selects the matching native page
+PASS Navigation preserves the complete hardware draft
+PASS Navigation selects the matching native page
+PASS Navigation preserves the complete hardware draft
+PASS Navigation selects the matching native page
+PASS Navigation preserves the complete hardware draft
+PASS Navigation selects the matching native page
+PASS Navigation preserves the complete hardware draft
+PASS Navigation selects the matching native page
+PASS Navigation preserves the complete hardware draft
+PASS Navigation selects the matching native page
+PASS Navigation preserves the complete hardware draft
+PASS 100 appearance edits cannot modify hardware settings or submit IPC
+PASS Undo appearance restores saved visual settings only
+PASS Reset previews the default appearance
+PASS Offline gate blocks all writes and status IPC
+PASS Blocked requests never claim hardware command evidence
+PASS Accepted service response never implies optical confirmation
+PASS Transport failure clears command confirmation
+PASS Service missing/timeout preserves hardware drafts
+PASS Invalid service profile cannot replace the user's draft
+PASS Rejected or oversized Status preserves clean draft and revokes readiness
+PASS Rejected or oversized Status preserves clean draft and revokes readiness
+PASS Cached hub does not remain online after IPC loss
+PASS Explicit service-start completion leaves Preview without IPC or auto Live
+PASS Hub busy/owned-by-other-app navigation cannot reconnect implicitly
+PASS Keyboard Enter opens Settings through the real window handler
+PASS Keyboard Space activates Reset appearance
+PASS Minimize notification does not rebuild the background
+PASS Simulated suspend/resume does not submit hardware commands or alter drafts
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Every HOSHIZORA page has bounded logical hit targets at 100–200% DPI
+PASS Every HOSHIZORA page has non-overlapping control centers at 100–200% DPI
+PASS Small high-DPI viewport scrolls instead of shrinking type
+PASS Scroll offsets use the same coordinates as hit testing
+
+393 checks, 0 failures. Offline; no IPC, DLL, driver, or service actions.

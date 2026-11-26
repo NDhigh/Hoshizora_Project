@@ -1,0 +1,12 @@
+﻿{
+    "name":  "StartupProfileTests",
+    "startedUtc":  "2026-11-26T18:26:13.0987860Z",
+    "finishedUtc":  "2026-11-26T18:26:13.1265924Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\StartupProfileTests.exe",
+    "sha256":  "2BB72859284AB999D744333C62447348C75A67CDCF48FDEBB1BFC68210A0B26D",
+    "logSha256":  "34B6B6E652C98F7F80DE7FB1B3D43698B4CF237BBBD94DDF214E23E1EA342B27",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

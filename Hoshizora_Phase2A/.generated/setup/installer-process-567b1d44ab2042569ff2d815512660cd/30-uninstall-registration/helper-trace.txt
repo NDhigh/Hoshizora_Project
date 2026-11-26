@@ -1,0 +1,5 @@
+helper-start
+parent-exited
+journal-snapshot-written
+journal-ready
+uninstall-registration

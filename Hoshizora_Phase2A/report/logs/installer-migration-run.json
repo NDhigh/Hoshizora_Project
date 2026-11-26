@@ -1,0 +1,15 @@
+﻿{
+    "test":  "installer_migration_tests",
+    "exitCode":  0,
+    "isolatedRoot":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\setup\\installer-migration-7918dc618e594b93a9fd4d885c2d26ee",
+    "startedUtc":  "2026-11-26T17:50:28.8859682Z",
+    "timestampUtc":  "2026-11-26T17:50:30.5405738Z",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\setup\\InstallerMigrationTests.exe",
+    "executableHash":  "c6ef98bdc8fe000b8cbbe9e7fec67a27f1fecb59b86212fbb8dbe9494347c79d",
+    "binaryUnchanged":  true,
+    "payload":  [
+
+                ],
+    "logHash":  "66260aa121526ecf47fe63c96e5e393defa92bb995fb50588b162d1aa85525c6",
+    "scope":  "Source fixture with isolated files/HKCU; full-payload case runs the copied current GUI. Shipping Setup/Uninstall UI acceptance is separate."
+}

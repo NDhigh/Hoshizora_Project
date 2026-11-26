@@ -1,0 +1,30 @@
+﻿{
+    "test":  "installer_runtime_tests",
+    "exitCode":  0,
+    "isolatedRoot":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\setup\\installer-runtime-a9ee19f61bea41a392216f03082f617a",
+    "startedUtc":  "2026-11-26T17:50:30.7305221Z",
+    "timestampUtc":  "2026-11-26T17:50:31.6158858Z",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\setup\\InstallerRuntimeTests.exe",
+    "executableHash":  "2704de7eeef24c641d4b4805920dca723d326c1ac8f47a826bcc589d234529ef",
+    "binaryUnchanged":  true,
+    "payload":  [
+                    {
+                        "sha256":  "040b7e536b44c3cbea527d2c74ebaef5b31c640774f5e032cbd6c7bde42d49f3",
+                        "file":  "Hoshizora.exe"
+                    },
+                    {
+                        "sha256":  "afeb8967c59ed411c505d7d1858ef1846a9375129adfb3b6626d8cb90946d9b8",
+                        "file":  "HoshizoraService.exe"
+                    },
+                    {
+                        "sha256":  "06cc1466aa6f36736a186e3b48e8399a9a84e0d6141e3b3dd3c3055aa176683d",
+                        "file":  "HoshizoraSession.exe"
+                    },
+                    {
+                        "sha256":  "28cdcdf5ed74d8c1427be95938da32c3c3cf9143aa28aef345abe3fc0b0be091",
+                        "file":  "Uninstall.exe"
+                    }
+                ],
+    "logHash":  "7a2ef8f4524dc72f05b2a73861255855d1d3b616d6bf24691033165a90ae10ec",
+    "scope":  "Source fixture with isolated files/HKCU; full-payload case runs the copied current GUI. Shipping Setup/Uninstall UI acceptance is separate."
+}

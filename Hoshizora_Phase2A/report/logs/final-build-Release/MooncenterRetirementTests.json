@@ -1,0 +1,12 @@
+﻿{
+    "name":  "MooncenterRetirementTests",
+    "startedUtc":  "2026-11-26T18:26:06.5592891Z",
+    "finishedUtc":  "2026-11-26T18:26:06.5764337Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\MooncenterRetirementTests.exe",
+    "sha256":  "54AE102B6F6C01926937C2F53E47EEA6D42A89AE777EC92CEE02816887DFF35A",
+    "logSha256":  "B6B41A080AAA3353B0F7A2C64BCFD00DFC0A2A213A46EFDD0F19F1B5F2B7D04B",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

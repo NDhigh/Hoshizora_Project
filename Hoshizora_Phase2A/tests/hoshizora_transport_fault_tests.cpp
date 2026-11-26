@@ -1,0 +1,8 @@
+#include "../src/protocol.h"
+#include <cstdio>
+#include <string>
+struct Fault {std::wstring pipe;HANDLE ready;int mode;};
+DWORD WINAPI Server(void* ptr){auto&f=*static_cast<Fault*>(ptr);HANDLE h=CreateNamedPipeW(f.pipe.c_str(),PIPE_ACCESS_DUPLEX,PIPE_TYPE_MESSAGE|PIPE_READMODE_MESSAGE|PIPE_WAIT,1,sizeof(rgb::Response),sizeof(rgb::Request),1000,nullptr);SetEvent(f.ready);if(h==INVALID_HANDLE_VALUE)return 1;if(!ConnectNamedPipe(h,nullptr)&&GetLastError()!=ERROR_PIPE_CONNECTED){CloseHandle(h);return 2;}rgb::Request q{};DWORD n=0;ReadFile(h,&q,sizeof q,&n,nullptr);rgb::Response r{};if(f.mode==0)r.version=999;if(f.mode==1)r.magic=0;if(f.mode==3)Sleep(350);else WriteFile(h,&r,f.mode==2?32:sizeof r,&n,nullptr);DisconnectNamedPipe(h);CloseHandle(h);return 0;}
+int wmain(){int bad=0;rgb::Request q{};rgb::Response r{};auto missing=L"\\\\.\\pipe\\HoshizoraMissing-"+std::to_wstring(GetCurrentProcessId());ULONGLONG t=GetTickCount64();if(rgb::Exchange(q,r,120,missing.c_str()))++bad;if(GetTickCount64()-t>700)++bad;
+ for(int mode=0;mode<4;mode++){Fault f{L"\\\\.\\pipe\\HoshizoraFault-"+std::to_wstring(GetCurrentProcessId())+L"-"+std::to_wstring(mode),CreateEventW(nullptr,TRUE,FALSE,nullptr),mode};HANDLE thread=CreateThread(nullptr,0,Server,&f,0,nullptr);WaitForSingleObject(f.ready,3000);t=GetTickCount64();if(rgb::Exchange(q,r,150,f.pipe.c_str()))++bad;if(GetTickCount64()-t>750)++bad;WaitForSingleObject(thread,3000);CloseHandle(thread);CloseHandle(f.ready);}
+ printf("Transport fault tests: missing pipe, wrong response version/magic, truncated reply, timeout: %s (%d failures); test-only pipes, no live service\n",bad?"FAIL":"PASS",bad);return bad?1:0;}

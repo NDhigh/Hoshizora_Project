@@ -1,0 +1,12 @@
+﻿{
+    "name":  "LianLiStrimerProtocolTests",
+    "startedUtc":  "2026-11-26T18:26:03.7853722Z",
+    "finishedUtc":  "2026-11-26T18:26:04.4511238Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\LianLiStrimerProtocolTests.exe",
+    "sha256":  "DBD9A13149A646292E09CBDE7905B3770FDA431B5F8060A35DE9E44356B2BDB7",
+    "logSha256":  "7C57C220CFF5198FE75A8B44CF876E77E777472F4830AF8D7A0D00D168E73104",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

@@ -1,0 +1,11 @@
+﻿connected=1
+ready=1
+devices=7
+message=Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Fan speed follows motherboard PWM. Lighting is unchanged.
+device[0]=NVIDIA GeForce RTX 5080; kind=1; channels=1; leds=1
+device[1]=Lexar / ENE DRAM; kind=2; channels=1; leds=8
+device[2]=Lexar / ENE DRAM; kind=2; channels=1; leds=8
+device[3]=ASRock RGB header 1; kind=4; channels=1; leds=1
+device[4]=ASRock ARGB header 1; kind=4; channels=1; leds=80
+device[5]=ASRock ARGB header 2; kind=4; channels=1; leds=80
+device[6]=ASRock PCB; kind=4; channels=1; leds=7

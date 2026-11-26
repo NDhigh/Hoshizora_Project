@@ -1,0 +1,4 @@
+journal-snapshot-written
+journal-ready
+uninstall-registration
+uninstall-file

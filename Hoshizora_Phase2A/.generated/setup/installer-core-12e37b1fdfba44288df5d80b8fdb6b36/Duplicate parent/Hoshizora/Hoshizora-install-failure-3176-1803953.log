@@ -1,0 +1,3 @@
+2026-11-26T03:23:20Z FAIL registration; Windows state rollback PASS
+2026-11-26T03:23:20Z FAIL install; rollback PASS
+2026-11-26T03:23:20Z PASS interrupted transaction recovered

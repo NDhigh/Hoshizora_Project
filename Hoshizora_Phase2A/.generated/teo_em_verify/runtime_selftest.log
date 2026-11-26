@@ -1,0 +1,18 @@
+FAIL shipping GUI action binds four explicit mock targets through real isolated worker processes
+FAIL wrong-epoch Release is rejected and cleanup is not mislabeled as acknowledged
+FAIL hung SDK surrogate is cancelled at process boundary with bounded Stop
+PASS isolated child process exits; no orphan after failure/release
+FAIL stale worker epoch is rejected and cannot confirm a new session
+PASS isolated child process exits; no orphan after failure/release
+PASS raw HID JSON preserves unknown TX completion and excludes bytes outside completed RX span
+PASS controller-state JSON separates failed query from accepted Lighting and retains pre-query transport time
+FAIL 15-second runtime deadline completes with no GUI message pump
+FAIL timed shipping worker acknowledges Release, exits, and receives exactly Start plus OFF
+FAIL explicit mock request retains requested flag but performs no controller-state or HID queries
+FAIL worker trace retains correlated initial/OFF/release/exit boundaries after terminal cleanup
+PASS actual worker OFF API invocation meets tolerance separately from dispatcher dispatch
+FAIL deadline uses correlated worker transport boundary rather than reply/diagnostic completion
+TIMED_JSON {"durationMs":0,"toleranceMs":250,"requestAcceptedMs":0,"dispatchMs":0,"transportCompletedMs":0,"deadlineMs":0,"stopRequestedMs":0,"offSubmittedMs":0,"offCompletedMs":0,"releaseRequestedMs":0,"releaseCompletedMs":0,"deadlineMet":false,"releaseAck":false,"workerExited":false}
+FAIL Frame received after lease expiry is refused even when pipe read began before deadline
+FAIL expired lease acknowledges correlated Release in bounded tombstone window
+16 shipping GUI production-runtime checks, 11 failures. Explicit mock IPC only; no physical discovery or SDK init.

@@ -1,0 +1,12 @@
+﻿{
+    "name":  "EffectCapabilityTests",
+    "startedUtc":  "2026-11-26T18:26:13.2590558Z",
+    "finishedUtc":  "2026-11-26T18:26:13.2999244Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\EffectCapabilityTests.exe",
+    "sha256":  "8D592A1662B800DADC9BF958FF306A6C16D61D376B20F9E17986BC503B3A2D12",
+    "logSha256":  "32B20F1F08DDB701E62E1106F95DB3AD5BBBF7513410DF128E3C8779956AEB48",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

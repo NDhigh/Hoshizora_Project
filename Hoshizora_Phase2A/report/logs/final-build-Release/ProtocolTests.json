@@ -1,0 +1,12 @@
+﻿{
+    "name":  "ProtocolTests",
+    "startedUtc":  "2026-11-26T18:26:03.5428756Z",
+    "finishedUtc":  "2026-11-26T18:26:03.5956522Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\ProtocolTests.exe",
+    "sha256":  "4CAB782F5B39C16D0525B470547FD0947E36B9F3882B46BB64ECC275107AA766",
+    "logSha256":  "C183C75C065C45B669376112B254BB1B7BD90A60A1CEA41D6DBD77B2D9109237",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

@@ -1,0 +1,8 @@
+journal-snapshot-written
+journal-ready
+uninstall-registration
+uninstall-file
+uninstall-file
+uninstall-file
+uninstall-file
+transaction-committed

@@ -1,0 +1,8 @@
+﻿{
+    "scope":  "GUI + private real adapter preview; physical operations rejected",
+    "exitCode":  1,
+    "configuration":  "Release",
+    "harnessHash":  "F669E6CC2A3F51107E889EFD332BDABD2A8DC68AE77371DD0DF8C8C64348E6CA",
+    "workerHash":  "DFCF9FDEEBE3D5D85E62A4546850761ED83485BC029B875FB7EC81F2E32C4EB1",
+    "timeUtc":  "2026-11-25T13:41:43.0809879Z"
+}

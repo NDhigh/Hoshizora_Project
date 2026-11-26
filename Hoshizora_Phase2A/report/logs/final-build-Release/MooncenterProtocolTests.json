@@ -1,0 +1,12 @@
+﻿{
+    "name":  "MooncenterProtocolTests",
+    "startedUtc":  "2026-11-26T18:26:06.3807468Z",
+    "finishedUtc":  "2026-11-26T18:26:06.3919744Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\MooncenterProtocolTests.exe",
+    "sha256":  "D4072DA116EAD1254555954C60264F65954F93FB38011C96B2F229DA6F0A373C",
+    "logSha256":  "5E1965D1FAC0C85AAC6042C892FE9E734277A7C1BA0BD18053731D018867E6FC",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

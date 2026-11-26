@@ -1,0 +1,12 @@
+﻿{
+    "name":  "MotherboardTests",
+    "startedUtc":  "2026-11-26T18:26:06.2450701Z",
+    "finishedUtc":  "2026-11-26T18:26:06.2548909Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\MotherboardTests.exe",
+    "sha256":  "B9A69A834AC52B1CF08F0030F698A4365AF23C14BFD5244680BE33A0F7BE2C51",
+    "logSha256":  "362137986F8CE30B1080DDA87C682D02E083F672EC5E5817004BB77E56730957",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

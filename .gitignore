@@ -1,0 +1,33 @@
+# Thư mục build và cấu hình IDE
+build/
+out/
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+RelWithDebInfo/
+.vs/
+.vscode/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# File biên dịch tạm C++ (nặng và thay đổi liên tục)
+*.obj
+*.o
+*.pch
+*.ipch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.tlog
+*.lastbuildstate
+*.idb
+*.suo
+*.user
+*.db
+*.opendb

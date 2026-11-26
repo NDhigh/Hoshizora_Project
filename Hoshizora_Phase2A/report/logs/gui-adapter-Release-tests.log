@@ -1,0 +1,36 @@
+PASS mouse opens adapter acceptance Studio through production handler
+PASS metadata discovery completes asynchronously without a service or RGB command
+FAIL present Strimer candidate exposes twelve correctly indexed logical ports
+DISCOVERY candidates=4; strimerCandidate=present; metadata only; not physical-control evidence
+PASS capacity query uses exact Strimer identity through production runtime with writes disabled and neutral output
+PASS capacity query builder rejects a non-Strimer target
+PASS Strimer Hardware Studio exposes an available-port picker and explicit read-only capacity query
+PASS Strimer color trial is blocked until a live capacity query and available port selection
+PASS metadata or unbound provider never implies ready/owned/verified hardware
+PASS GUI command preview reaches private production adapter worker and returns
+PASS actual bridge reply is COMMAND GENERATED only, not submitted or transport verified
+PASS GUI through engine translator registry proxy worker bridge retains request correlation
+TRACE 1 ApplicationRequest Adapter command preview; no ownership or writes
+TRACE 1 CapabilityPlan Host renderer with compatible RGB output
+TRACE 1 RegistryResolve hid:HID\VID_0CF2&PID_A200&MI_01\9&25FAA781&0&0000
+TRACE 1 EffectFrame Unchanged HOSHIZORA renderer
+TRACE 1 CapabilityTranslate Command generated from declared capability; verification level remains independent
+TRACE 1 AdapterPreview COMMAND GENERATED at real adapter boundary; no backend initialization, ownership claim or HID write.
+PASS another registered vendor adapter uses the same Studio preview and IPC path without hardware initialization
+PASS another registered vendor adapter uses the same Studio preview and IPC path without hardware initialization
+PASS another registered vendor adapter uses the same Studio preview and IPC path without hardware initialization
+PASS self-test/offline launch rejects physical actions even at dispatch boundary
+PASS stale acceptance completion cannot revive readiness
+PASS preview-only worker rejects configuration/live commands before backend initialization
+PASS live worker rejects non-GUI parent process even with an inherited pipe
+PASS configuration evidence preserves the last port as well as queried product/firmware; no collapsed topology
+PASS configuration evidence excludes serial and does not claim physically connected outputs
+PASS configuration telemetry does not relabel backend-derived static lighting capabilities as queried or verified
+PASS acceptance preview preserves hardware profiles and production service IPC count
+PASS adapter workspace controls have bounded disjoint hit targets
+PASS adapter workspace controls have bounded disjoint hit targets
+PASS adapter workspace controls have bounded disjoint hit targets
+PASS mock and physical workspaces remain visibly separate
+PASS brightness-only target disables RGB picker presets and native edit fields
+PASS unsupported RGB edits and Rainbow selection cannot bypass target capability filtering
+28 GUI adapter checks, 1 failures. Real private worker/Win32 dispatch; NO physical initialization or lighting writes.

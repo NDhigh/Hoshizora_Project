@@ -1,0 +1,12 @@
+﻿{
+    "name":  "BackendTests",
+    "startedUtc":  "2026-11-26T18:26:05.9427961Z",
+    "finishedUtc":  "2026-11-26T18:26:05.9639566Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\BackendTests.exe",
+    "sha256":  "2FFD16F0EBBC9AA33F6146B685E7CB90C70FCAE3FA28D3479192E828A5E2AEBC",
+    "logSha256":  "5D1E3230F5F786F9C0DC4C69408B95117F48DC5B12E1AD03A410B0CAED7F6202",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

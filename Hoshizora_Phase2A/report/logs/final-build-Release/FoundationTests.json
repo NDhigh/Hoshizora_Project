@@ -1,0 +1,12 @@
+﻿{
+    "name":  "FoundationTests",
+    "startedUtc":  "2026-11-26T18:26:12.9331990Z",
+    "finishedUtc":  "2026-11-26T18:26:12.9601568Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\FoundationTests.exe",
+    "sha256":  "F45A2C5388888FF49A2AF3D96A2129ACB7163D1FB40B3F0E56A55748106A0E66",
+    "logSha256":  "A28F6A1867904569A9A09148D207C20AEA36F6EA23B470F48D33D2207CD87F38",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

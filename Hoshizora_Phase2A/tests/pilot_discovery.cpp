@@ -1,0 +1,9 @@
+#include "../src/pilot_identity.h"
+#include <cstdio>
+#include <fstream>
+std::string Utf(const std::wstring&w){int n=WideCharToMultiByte(CP_UTF8,0,w.data(),(int)w.size(),nullptr,0,nullptr,nullptr);std::string s(n,' ');WideCharToMultiByte(CP_UTF8,0,w.data(),(int)w.size(),s.data(),n,nullptr,nullptr);return s;}
+std::string Quote(const std::wstring&w){std::string out="\"";for(char c:Utf(w)){if(c=='"'||c=='\\')out+='\\';if((unsigned char)c<32)out+=' ';else out+=c;}return out+'"';}
+int wmain(int argc,wchar_t**argv){if(argc!=2&&argc!=3)return 2;std::wstring error,ownership;auto rows=argc==3&&!wcscmp(argv[2],L"coolmoon")?hoshizora::pilot::Discover(error,0x1a86,0xfe05,0xff00):hoshizora::pilot::Discover(error);bool ready=hoshizora::pilot::OwnershipPreflight(ownership,argc==3&&!wcscmp(argv[2],L"coolmoon")?"hoshizora.coolmoon.static":"hoshizora.asrock.static");FILE*f=_wfopen(argv[1],L"wb");if(!f)return 3;
+ std::string json="{\"scope\":\"Metadata only; access0 handles, no HID report reads/writes, no SDK initialization\",\"processServicePreflight\":"+std::string(ready?"true":"false")+",\"ownershipNote\":"+Quote(ownership)+",\"error\":"+Quote(error)+",\"devices\":[";
+ for(size_t i=0;i<rows.size();i++){if(i)json+=',';auto&x=rows[i];json+="{\"path\":"+Quote(x.path)+",\"instance\":"+Quote(x.instance)+",\"parent\":"+Quote(x.parent)+",\"serial\":"+Quote(x.serial)+",\"vid\":"+std::to_string(x.vid)+",\"pid\":"+std::to_string(x.pid)+",\"usagePage\":"+std::to_string(x.usagePage)+",\"usage\":"+std::to_string(x.usage)+",\"inputBytes\":"+std::to_string(x.inputBytes)+",\"outputBytes\":"+std::to_string(x.outputBytes)+",\"descriptorVerified\":"+(x.descriptorVerified?"true":"false")+"}";}
+ json+="]}\n";fwrite(json.data(),1,json.size(),f);fclose(f);printf("Metadata candidates: %zu; no lighting writes\n",rows.size());return error.empty()?0:1;}

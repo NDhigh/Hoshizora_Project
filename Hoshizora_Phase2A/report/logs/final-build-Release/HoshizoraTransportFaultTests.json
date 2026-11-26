@@ -1,0 +1,12 @@
+﻿{
+    "name":  "HoshizoraTransportFaultTests",
+    "startedUtc":  "2026-11-26T18:26:12.2905815Z",
+    "finishedUtc":  "2026-11-26T18:26:12.8003964Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\HoshizoraTransportFaultTests.exe",
+    "sha256":  "B3EAA447C2D724B1800E337D04CF31A5D6F12B3940D96AE2BE58924DA17F362B",
+    "logSha256":  "BA4C2E6D28E2D077B07D7AEED2D13CFC336B7A79595BE73D03D17D31C2C5D2FE",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

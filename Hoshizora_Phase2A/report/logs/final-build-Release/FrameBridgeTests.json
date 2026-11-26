@@ -1,0 +1,12 @@
+﻿{
+    "name":  "FrameBridgeTests",
+    "startedUtc":  "2026-11-26T18:26:04.5906628Z",
+    "finishedUtc":  "2026-11-26T18:26:04.6059450Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\FrameBridgeTests.exe",
+    "sha256":  "1663027052BEAF88DC20B5227319BD7DAA7A111897CDC8E9735856141A2DBC4A",
+    "logSha256":  "FAE7E5CC7AE2BF5AC877DB13A085E914DF2FA284D29652AF3E1F28A173D38B3B",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}

@@ -1,0 +1,10 @@
+﻿{
+    "name":  "SdkTraceTests",
+    "startedUtc":  "2026-11-26T18:26:05.7986053Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\SdkTraceTests.exe",
+    "sha256":  "0A6801CD17A0A27DCFC0B0A9D62FB0D08EAE03675E196ECAA6A41DB35A4A2B57",
+    "logSha256":  "6864DF8D77F3F7DCEB42007AAF9F555BD6AD798FAB79A7A956F085CC61C8406E",
+    "scope":  "Offline S1 trace capture only; read-only CTIIO query; no SDK initialization or hardware writes."
+}

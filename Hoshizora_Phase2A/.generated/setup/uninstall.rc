@@ -1,0 +1,26 @@
+﻿#include <windows.h>
+101 ICON "E:/Led_RGB_ControlCenter_For_PC/LED_Ram__GPU/Hoshizora/WorkingSpace/beta_version_13_dev/Hoshizora_Phase2A/assets/Hoshizora.ico"
+1 RT_MANIFEST "E:/Led_RGB_ControlCenter_For_PC/LED_Ram__GPU/Hoshizora/WorkingSpace/beta_version_13_dev/Hoshizora_Phase2A/assets/Hoshizora.manifest"
+1 VERSIONINFO
+ FILEVERSION 0,2,0,10
+ PRODUCTVERSION 0,2,0,10
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x2L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "HOSHIZORA Setup - Foundation Beta\0"
+   VALUE "FileVersion", "0.2.0-beta.10\0"
+   VALUE "ProductName", "HOSHIZORA RGB Control Center\0"
+   VALUE "ProductVersion", "0.2.0-beta.10\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

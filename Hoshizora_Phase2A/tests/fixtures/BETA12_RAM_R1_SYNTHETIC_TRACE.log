@@ -1,0 +1,34 @@
+SESSION 778899 process=4242 thread=31337 clock=GetTickCount64; synthetic fixture only
+TRACE 1000 S1_CTIIO_BEFORE_INIT service=CTIIO state=4 statusWin32=0 startType=3 configWin32=0
+TRACE 1252 S1_CTIIO_AFTER_INIT service=CTIIO state=4 statusWin32=0 startType=3 configWin32=0
+SDK_CONTROLLER 1100 kind=RAM stage=pre-init-uninit-begin
+SDK_CONTROLLER 1101 kind=RAM stage=init-begin returnType=void
+SDK_CONTROLLER 1200 kind=RAM stage=init-returned elapsedMs=99 successStatus=UNAVAILABLE
+S1_LIBRARY 1250 phase=after-init path=C:\LicensedVendor\vendor\iGameAPI\iGameDRAM.dll sha256=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+TRACE 1251 S1_LIBRARIES_COMPLETE phase=after-init sdkRoot=C:\LicensedVendor\vendor matchingLoadedModules=3 moduleListTruncated=false
+SDK_SAMPLE 1300 event=lease-ready threads=8 handles=42 frameEnergy GPU=0 RAM=0 PCB=0 audioRMS=0 peak=0 outputs=0 packets=0 writerReads=0 bridgePublish=1 bridgeRejected=0 firstReadTick=0 lastReadTick=0 p00=0,0,0 p01=0,0,0 p10=0,0,0 p11=0,0,0 p991=0,0,0
+TRACE 1400 ready-binding-no-color
+TRACE 1500 SDK_SUBMIT_BEGIN tick=1500 correlation=2 targetKind=2 color=255,0,0
+SDK_SUBMIT 1501 kind=RAM index=0 calcMode=3 fps=1 color=FF0000 channels=1 apiReturn=void mode=1 parkAt=0
+SDK_SUBMIT 1502 kind=RAM index=1 calcMode=3 fps=1 color=FF0000 channels=1 apiReturn=void mode=1 parkAt=0
+TRACE 1503 SDK_SUBMIT_RESULT tick=1503 accepted=true color=255,0,0 detail=void API
+SDK_SAMPLE 1510 event=after-frame threads=8 handles=42 frameEnergy GPU=0 RAM=76500 PCB=0 audioRMS=0 peak=0 outputs=0 packets=0 writerReads=8 bridgePublish=2 bridgeRejected=0 firstReadTick=1501 lastReadTick=1510 p00=0,0,0 p01=255,0,0 p10=0,0,0 p11=255,0,0 p991=0,0,0
+S1_LIBRARY 1511 phase=after-first-frame path=C:\LicensedVendor\vendor\iGameAPI\iGameSpaceCalc.vendor.dll sha256=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+TRACE 1512 S1_LIBRARIES_COMPLETE phase=after-first-frame sdkRoot=C:\LicensedVendor\vendor matchingLoadedModules=4 moduleListTruncated=false
+SDK_LIFECYCLE 2700 kind=RAM stage=park-uninit-begin due=2700
+TRACE 2800 SESSION_STOP tick=2800
+TRACE 2801 SDK_STOP_PARK_BEGIN
+TRACE 2802 SDK_STOP_PARK_END
+TRACE 16500 SDK_OFF_SUBMIT_BEGIN tick=16500 correlation=3 targetKind=2 color=0,0,0
+SDK_SUBMIT 16501 kind=RAM index=0 calcMode=3 fps=1 color=000000 channels=1 apiReturn=void mode=1 parkAt=0
+SDK_SUBMIT 16502 kind=RAM index=1 calcMode=3 fps=1 color=000000 channels=1 apiReturn=void mode=1 parkAt=0
+TRACE 16503 SDK_OFF_RESULT tick=16503 accepted=true color=0,0,0 detail=void API
+SDK_SAMPLE 16510 event=after-off threads=8 handles=42 frameEnergy GPU=0 RAM=0 PCB=0 audioRMS=0 peak=0 outputs=0 packets=0 writerReads=30 bridgePublish=3 bridgeRejected=0 firstReadTick=1501 lastReadTick=16510 p00=0,0,0 p01=0,0,0 p10=0,0,0 p11=0,0,0 p991=0,0,0
+S1_LIBRARY 16511 phase=after-off path=C:\LicensedVendor\vendor\iGameAPI\iGameSpaceCalc.vendor.dll sha256=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+TRACE 16512 S1_LIBRARIES_COMPLETE phase=after-off sdkRoot=C:\LicensedVendor\vendor matchingLoadedModules=4 moduleListTruncated=false
+TRACE 16600 SESSION_RELEASE_REQUEST tick=16600 correlation=4
+TRACE 16601 SESSION_CLEANUP_BEGIN
+TRACE 16602 S1_CTIIO_BEFORE_SHUTDOWN service=CTIIO state=4 statusWin32=0 startType=3 configWin32=0
+TRACE 16603 S1_CTIIO_AFTER_SHUTDOWN service=CTIIO state=4 statusWin32=0 startType=3 configWin32=0
+TRACE 16604 SESSION_RESOURCES_RELEASED
+TRACE 16605 SESSION_RELEASE_ACK tick=16605

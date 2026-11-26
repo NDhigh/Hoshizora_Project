@@ -1,0 +1,29 @@
+#include <windows.h>
+101 ICON "Hoshizora.ico"
+1 VERSIONINFO
+ FILEVERSION 0,3,0,11
+ PRODUCTVERSION 0,3,0,11
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS VS_FF_PRERELEASE
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "HOSHIZORA Personal Project\0"
+   VALUE "FileDescription", "HOSHIZORA Service - Development Beta\0"
+   VALUE "FileVersion", "0.3.0-beta.12\0"
+   VALUE "InternalName", "HoshizoraService\0"
+   VALUE "OriginalFilename", "HoshizoraService.exe\0"
+   VALUE "ProductName", "HOSHIZORA RGB Control Center\0"
+   VALUE "ProductVersion", "0.3.0-beta.12\0"
+   VALUE "Comments", "Temporary development icon. Branding approval pending.\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END

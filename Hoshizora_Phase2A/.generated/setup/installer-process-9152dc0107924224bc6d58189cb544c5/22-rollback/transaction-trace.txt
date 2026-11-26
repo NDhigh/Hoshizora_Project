@@ -1,0 +1,9 @@
+journal-snapshot-written
+journal-ready
+rollback-file
+rollback-file
+rollback-file
+rollback-manifest
+rollback-registration
+rollback-backup-removed
+transaction-committed

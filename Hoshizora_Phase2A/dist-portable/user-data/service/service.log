@@ -1,0 +1,317 @@
+﻿2026-11-25 20:48:53 No valid saved profile; startup restoration skipped.
+2026-11-25 20:48:53 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 20:48:54 SDK enumeration: targetMask=3, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 20:48:54 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 20:52:29 Native RGB controllers are connected.
+2026-11-25 20:52:29 Lighting applied with independent native frame profiles. PCB follows the same frame clock (one sampled color per zone). Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:53:03 Native RGB controllers are connected.
+2026-11-25 20:53:03 Lighting applied with independent native frame profiles. PCB static/off command applied. Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:53:06 Native RGB controllers are connected.
+2026-11-25 20:53:07 Lighting applied with independent native frame profiles. PCB follows the same frame clock (one sampled color per zone). Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:56:27 Native RGB controllers are connected.
+2026-11-25 20:56:27 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB follows the same frame clock (one sampled color per zone). Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:58:14 Native RGB controllers are connected.
+2026-11-25 20:58:14 Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 20:59:12 Native RGB controllers are connected.
+2026-11-25 20:59:12 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB follows the same frame clock (one sampled color per zone). Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:59:32 Native RGB controllers are connected.
+2026-11-25 20:59:32 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB follows the same frame clock (one sampled color per zone). Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:59:38 Native RGB controllers are connected.
+2026-11-25 20:59:38 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:59:48 Native RGB controllers are connected.
+2026-11-25 20:59:48 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 20:59:51 Native RGB controllers are connected.
+2026-11-25 20:59:51 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Applied profile saved for Beta 12 portable service restore.
+2026-11-25 21:11:18 Controller stopped.
+2026-11-25 21:11:21 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 21:11:22 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 21:11:22 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 21:11:22 Native RGB controllers are connected.
+2026-11-25 21:11:22 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer not synchronized: Close L-Connect 3 and its service before Center can own Strimer: L-Connect-Service.exe Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 21:11:24 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 21:11:24 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 21:11:24 Native RGB controllers are connected.
+2026-11-25 21:57:00 Legacy profile loaded through v7 migration. Disk is preserved until explicit Apply.
+2026-11-25 21:57:00 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 21:57:01 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 21:57:01 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 21:57:01 Native RGB controllers are connected.
+2026-11-25 21:57:01 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer follows Center Global/Space across selected channels (30 fps). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 21:57:45 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio host animation active across selected channels (30 fps). Strimer settings saved cleanly.
+2026-11-25 21:58:00 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio host animation active across selected channels (30 fps). Strimer settings saved cleanly.
+2026-11-25 21:58:27 Strimer Plus V2 hardware-native presets applied (Complete/Individual + Ch1/Ch2; zero host frame thread). Strimer settings saved cleanly.
+2026-11-25 21:58:33 Strimer Plus V2 hardware-native presets applied (Complete/Individual + Ch1/Ch2; zero host frame thread). Strimer settings saved cleanly.
+2026-11-25 21:58:37 Strimer Plus V2 hardware-native presets applied (Complete/Individual + Ch1/Ch2; zero host frame thread). Strimer settings saved cleanly.
+2026-11-25 21:58:56 Strimer Plus V2 hardware-native presets applied (Complete/Individual + Ch1/Ch2; zero host frame thread). Strimer settings saved cleanly.
+2026-11-25 21:59:46 Strimer Plus V2 hardware-native presets applied (Complete/Individual + Ch1/Ch2; zero host frame thread). Strimer settings saved cleanly.
+2026-11-25 22:00:27 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer follows Center Global/Space across selected channels (30 fps). Strimer settings saved cleanly.
+2026-11-25 22:24:45 Controller stopped.
+2026-11-25 22:24:48 Legacy profile loaded through v7 migration. Disk is preserved until explicit Apply.
+2026-11-25 22:24:48 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 22:24:50 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 22:24:50 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 22:24:50 Native RGB controllers are connected.
+2026-11-25 22:24:50 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer follows Center Global/Space with fast 60 Hz sync. Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 22:24:52 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 22:24:52 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 22:24:52 Native RGB controllers are connected.
+2026-11-25 22:25:22 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix animation active at 60 Hz across selected channels. Strimer settings saved cleanly.
+2026-11-25 22:25:35 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix animation active at 60 Hz across selected channels. Strimer settings saved cleanly.
+2026-11-25 22:25:41 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix animation active at 60 Hz across selected channels. Strimer settings saved cleanly.
+2026-11-25 22:25:45 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix animation active at 60 Hz across selected channels. Strimer settings saved cleanly.
+2026-11-25 22:44:48 Controller stopped.
+2026-11-25 22:44:50 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 22:44:51 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 22:44:51 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 22:44:51 Native RGB controllers are connected.
+2026-11-25 22:44:51 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 22:44:53 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 22:44:53 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 22:44:53 Native RGB controllers are connected.
+2026-11-25 22:45:23 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:28 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:31 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:34 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:37 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:42 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:46 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:51 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:54 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:45:55 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (paced ~45 Hz delta HID). Strimer settings saved cleanly.
+2026-11-25 22:49:33 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (delta HID). Strimer settings saved cleanly.
+2026-11-25 22:52:55 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (delta HID). Strimer settings saved cleanly.
+2026-11-25 22:53:00 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (delta HID). Strimer settings saved cleanly.
+2026-11-25 22:58:44 Controller stopped.
+2026-11-25 22:58:47 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 22:58:48 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 22:58:48 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 22:58:48 Native RGB controllers are connected.
+2026-11-25 22:58:48 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (50 Hz QPC). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 22:58:50 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 22:58:50 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 22:58:50 Native RGB controllers are connected.
+2026-11-25 22:59:53 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (50 Hz QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:00:03 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (50 Hz QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:00:07 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (50 Hz QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:00:09 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (50 Hz QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:01:09 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (50 Hz QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:01:12 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (50 Hz QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:02:13 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (50 Hz QPC). Strimer settings saved cleanly.
+2026-11-25 23:19:43 Controller stopped.
+2026-11-25 23:19:46 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-25 23:19:48 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 23:19:48 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 23:19:48 Native RGB controllers are connected.
+2026-11-25 23:19:48 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-25 23:19:50 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-25 23:19:50 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-25 23:19:50 Native RGB controllers are connected.
+2026-11-25 23:20:00 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:20:17 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:23:11 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:28:53 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:29:00 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:29:02 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:29:06 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:32:23 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:32:35 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:52:16 Strimer control released because an external controller process appeared. Close L-Connect 3 and its service before HOSHIZORA can own Strimer: LedRgbService.exe
+2026-11-25 23:52:43 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-25 23:53:12 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer follows Center Global/Space with 25 Hz MCU-locked QPC delta HID. Strimer settings saved cleanly.
+2026-11-25 23:53:16 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 09:53:37 Native controller started. Execution account=MinhDuc, elevated=no
+2026-11-26 09:53:38 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=0/0.
+2026-11-26 09:53:38 Vendor SDK connected. 1 GPU, 0 RAM RGB devices. Run service as LocalSystem or Administrator for Lexar RAM CTIIO access. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 09:53:38 Native RGB controllers are connected.
+2026-11-26 09:53:38 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 10:37:23 Controller stopped.
+2026-11-26 10:37:26 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 10:37:28 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 10:37:28 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 10:37:28 Native RGB controllers are connected.
+2026-11-26 10:37:28 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 10:37:30 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 10:37:30 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 10:37:30 Native RGB controllers are connected.
+2026-11-26 13:10:13 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 13:10:15 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 13:10:15 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 13:10:15 Native RGB controllers are connected.
+2026-11-26 13:10:15 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 14:22:41 Controller stopped.
+2026-11-26 14:22:44 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 14:22:46 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 14:22:46 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 14:22:46 Native RGB controllers are connected.
+2026-11-26 14:22:46 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 14:22:48 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 14:22:48 Vendor SDK connected. 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 14:22:48 Native RGB controllers are connected.
+2026-11-26 14:34:55 Controller stopped.
+2026-11-26 14:34:56 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 14:34:56 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 14:34:56 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 14:34:56 Native RGB controllers are connected.
+2026-11-26 14:34:57 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 14:34:57 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 14:34:57 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 14:34:57 Native RGB controllers are connected.
+2026-11-26 14:40:28 Native RGB controllers are connected.
+2026-11-26 14:40:28 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:40:45 Native RGB controllers are connected.
+2026-11-26 14:40:45 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:41:13 Native RGB controllers are connected.
+2026-11-26 14:41:13 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:41:30 Native RGB controllers are connected.
+2026-11-26 14:41:30 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:41:33 Native RGB controllers are connected.
+2026-11-26 14:41:33 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:11 Native RGB controllers are connected.
+2026-11-26 14:42:11 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:15 Native RGB controllers are connected.
+2026-11-26 14:42:15 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:24 Native RGB controllers are connected.
+2026-11-26 14:42:24 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:26 Native RGB controllers are connected.
+2026-11-26 14:42:26 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:29 Native RGB controllers are connected.
+2026-11-26 14:42:29 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:32 Native RGB controllers are connected.
+2026-11-26 14:42:32 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:42 Native RGB controllers are connected.
+2026-11-26 14:42:42 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:44 Native RGB controllers are connected.
+2026-11-26 14:42:44 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:48 Native RGB controllers are connected.
+2026-11-26 14:42:48 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:50 Native RGB controllers are connected.
+2026-11-26 14:42:50 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:53 Native RGB controllers are connected.
+2026-11-26 14:42:53 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:42:59 Native RGB controllers are connected.
+2026-11-26 14:42:59 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Applied profile saved for Beta 12 portable service restore.
+2026-11-26 14:54:16 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 14:54:16 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 14:54:16 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 14:54:16 Native RGB controllers are connected.
+2026-11-26 14:54:17 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 14:54:27 Native RGB controllers are connected.
+2026-11-26 14:54:27 Coolmoon USB HID connection was lost; waiting to reconnect.
+2026-11-26 14:54:30 Native RGB controllers are connected.
+2026-11-26 14:54:30 Coolmoon hub reconnected automatically (#1). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 16:43:58 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer follows Center Global/Space with 25 Hz MCU-locked QPC delta HID. Strimer settings saved cleanly.
+2026-11-26 16:44:22 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 16:45:33 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 16:45:38 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 16:55:34 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:55:40 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:55:55 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:11 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:20 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:25 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:30 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:35 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:44 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:56:52 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:57:13 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:57:23 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:57:53 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:58:01 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:58:06 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:58:11 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:58:20 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:58:50 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:58:53 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:13 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:24 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:27 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:30 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:41 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:49 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 16:59:54 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:01 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:08 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:18 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:21 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:23 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:30 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:00:31 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:01:52 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:07:19 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:07:28 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:07:35 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:07:42 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:07:46 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:07:51 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:07:59 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio + L-Connect matrix queued animation active (25 Hz MCU-locked QPC delta HID). Strimer settings saved cleanly.
+2026-11-26 17:11:09 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:11:39 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:51:45 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 17:51:51 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 20:17:50 Controller stopped.
+2026-11-26 20:17:51 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 20:17:52 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 20:17:52 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 20:17:52 Native RGB controllers are connected.
+2026-11-26 20:17:52 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 20:17:52 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 20:17:52 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 20:17:52 Native RGB controllers are connected.
+2026-11-26 20:20:10 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 20:20:17 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 20:20:20 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 20:20:23 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Strimer settings saved cleanly.
+2026-11-26 21:32:06 Controller stopped.
+2026-11-26 21:32:08 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 21:32:08 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 21:32:08 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 21:32:08 Native RGB controllers are connected.
+2026-11-26 21:32:08 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 21:32:09 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 21:32:09 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 21:32:09 Native RGB controllers are connected.
+2026-11-26 22:25:25 Controller stopped.
+2026-11-26 22:25:26 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 22:25:26 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 22:25:26 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 22:25:26 Native RGB controllers are connected.
+2026-11-26 22:25:27 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Hub uses Luma frames. Adjust the linked effect in Global; boot-memory phase is not read back.
+2026-11-26 22:25:27 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 22:25:27 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 22:25:27 Native RGB controllers are connected.
+2026-11-26 22:36:01 Manual fan duty applied. Lighting is unchanged.
+2026-11-26 22:36:29 Fan speed follows motherboard PWM. Lighting is unchanged.
+2026-11-26 23:06:16 Controller stopped.
+2026-11-26 23:06:18 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 23:06:18 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 23:06:18 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 23:06:18 Native RGB controllers are connected.
+2026-11-26 23:06:18 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Fan speed follows motherboard PWM. Lighting is unchanged.
+2026-11-26 23:06:19 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 23:06:19 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 23:06:19 Native RGB controllers are connected.
+2026-11-26 23:47:29 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-26 23:47:31 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-26 23:47:31 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-26 23:47:31 Native RGB controllers are connected.
+2026-11-26 23:47:31 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Coolmoon HID transfer timed out.
+2026-11-26 23:47:33 Native RGB controllers are connected.
+2026-11-26 23:47:33 Coolmoon hub reconnected automatically (#1). Fan speed follows motherboard PWM. Lighting is unchanged.
+2026-11-27 00:23:30 Controller stopped.
+2026-11-27 00:23:31 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-27 00:23:32 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-27 00:23:32 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-27 00:23:32 Native RGB controllers are connected.
+2026-11-27 00:23:32 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Fan speed follows motherboard PWM. Lighting is unchanged.
+2026-11-27 00:23:32 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-27 00:23:32 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-27 00:23:32 Native RGB controllers are connected.
+2026-11-27 00:51:49 Controller stopped.
+2026-11-27 00:51:51 Native controller started. Execution account=MinhDuc, elevated=yes
+2026-11-27 00:51:51 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-27 00:51:51 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-27 00:51:51 Native RGB controllers are connected.
+2026-11-27 00:51:51 Lighting applied with independent native frame profiles. Music reads active Windows outputs; sensitivity controls gain, brightness controls LED intensity. PCB static/off command applied. Strimer Studio low-latency host animation active (25 Hz MCU-locked QPC). Fan speed follows motherboard PWM. Lighting is unchanged.
+2026-11-27 00:51:52 SDK enumeration: targetMask=7, RAM enabled=1, GPU raw/accepted=1/1, RAM raw/accepted=2/2.
+2026-11-27 00:51:52 Native direct hardware connected (0 vendor DLLs): 1 GPU, 2 RAM RGB devices. ASRock USB LED controller connected; configuration read without changing LEDs.
+2026-11-27 00:51:52 Native RGB controllers are connected.

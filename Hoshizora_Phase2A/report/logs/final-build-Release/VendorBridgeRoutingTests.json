@@ -1,0 +1,12 @@
+﻿{
+    "name":  "VendorBridgeRoutingTests",
+    "startedUtc":  "2026-11-26T18:26:04.7481844Z",
+    "finishedUtc":  "2026-11-26T18:26:04.7582814Z",
+    "exitCode":  0,
+    "configuration":  "Release",
+    "executable":  "E:\\Led_RGB_ControlCenter_For_PC\\LED_Ram__GPU\\Hoshizora\\WorkingSpace\\beta_version_13_dev\\Hoshizora_Phase2A\\.generated\\tests\\VendorBridgeRoutingTests.exe",
+    "sha256":  "461202DD94BC219E39CF44F2C3C47A0FD5F3C8D916D5972B9BDDF995B488B0CC",
+    "logSha256":  "B7DE2FED0C9B5A385D9ABC27F9BE7E630C678FFFAE757CD2280B95CC20A13642",
+    "scope":  "Compiled fixture: no physical hardware writes. Not execution of the shipping GUI/service.",
+    "frameBridgeSha256":  "2FA46119626B29E06058CD106363B74A9F6003D2610FC85A9E166F2324625077"
+}
