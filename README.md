@@ -1,4 +1,4 @@
-# HOSHIZORA `0.3.0-beta.17` (`Hoshizora_Phase2A`)
+# HOSHIZORA `0.3.0-beta.18` (`Hoshizora_Phase2A`)
 
 Native C++17 RGB Control Center built on **Direct3D 11 + DXGI FLIP_SEQUENTIAL + Direct2D / DirectComposition**, zero third-party vendor DLLs, and a modular service/UI architecture.
 
